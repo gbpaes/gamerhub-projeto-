@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notícias - GamerHub</title>
+
+<style>
+
+body{
+    background:#0F172A;
+    color:white;
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+header{
+    background:#1E293B;
+    padding:20px;
+    text-align:center;
+}
+
+main{
+    padding:30px;
+}
+
+a{
+    color:#8B5CF6;
+    text-decoration:none;
+}
+
+.container-noticias{
+    display:flex;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    background:#1E293B;
+    width:350px;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h2{
+    margin-top:0;
+}
+
+button{
+    background:#8B5CF6;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.voltar{
+    display:block;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>📰 Notícias GamerHub</h1>
+</header>
+
+<main>
+
+<h2>Últimas Notícias</h2>
+
+<div class="container-noticias">
+
+    <div class="card">
+
+        <img src="assets/gta6.jpg" alt="GTA VI">
+
+        <div class="card-content">
+
+            <h2>GTA VI</h2>
+
+            <p>
+                Confira as últimas novidades sobre o jogo mais aguardado da década,
+                incluindo novos personagens, mapa expandido e melhorias gráficas.
+            </p>
+
+            <a href="gta6.html">
+                <button>Ler mais</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<a class="voltar" href="index.html">← Voltar para Home</a>
+
+</main>
+
+</body>
+</html>
